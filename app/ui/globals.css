@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --background: hsl(60, 10%, 8%);
+  --input-bg: hsl(60, 10%, 18%);
+  --input-bg-focus: hsl(60, 10%, 20%);
+  --text-white: hsl(60, 100%, 98%);
+}
+
+@theme {
+  --color-text-white: var(--text-white);
+  --color-input-bg: var(--input-bg);
+  --color-input-bg-focus: var(--input-bg-focus);
+}
+
+body {
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}

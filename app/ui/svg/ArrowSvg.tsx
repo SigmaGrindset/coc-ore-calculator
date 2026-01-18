@@ -1,0 +1,10 @@
+const ArrowSvg = ({ size }: { size: number }) => {
+  return (
+    <>
+      <svg xmlns="http://www.w3.org/2000/svg" height={`${size}px`} viewBox="0 -960 960 960" width={`${size}px`} fill="#e8eaed" > <path d="M321-72.35 242.35-151l329-329-329-329L321-887.65 728.65-480 321-72.35Z" /></svg >
+    </>
+
+  );
+}
+
+export default ArrowSvg;
